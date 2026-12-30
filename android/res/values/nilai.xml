@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources><color name="utama">#006A75</color>
+<style name="Tema" parent="android:Theme.Material.Light.NoActionBar"><item name="android:windowBackground">@color/utama</item><item name="android:colorAccent">@color/utama</item><item name="android:colorPrimary">@color/utama</item><item name="android:statusBarColor">@color/utama</item></style></resources>

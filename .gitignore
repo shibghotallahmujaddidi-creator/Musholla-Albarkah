@@ -1,0 +1,5 @@
+# Kunci tanda tangan aplikasi, jangan pernah diunggah
+*.jks
+*.keystore
+*.idsig
+android/keluar/
